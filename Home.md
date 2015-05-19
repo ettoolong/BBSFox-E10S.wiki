@@ -13,5 +13,6 @@ message manager: https://developer.mozilla.org/en-US/Firefox/Multiprocess_Firefo
 nsIFrameScriptLoader: https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFrameScriptLoader<BR><BR>
 nsIMessageListenerManager: https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIMessageListenerManager<BR><BR>
 Frame script loading and lifetime: https://developer.mozilla.org/en-US/Firefox/Multiprocess_Firefox/Frame_script_loading_and_lifetime<BR><BR>
+Cross Process Object Wrappers: https://developer.mozilla.org/en-US/Firefox/Multiprocess_Firefox/Cross_Process_Object_Wrappers<BR><BR>
 
 徵求想參與開發的伙伴, 討論目前套件問題, 原始碼修改, 功能需求等.
