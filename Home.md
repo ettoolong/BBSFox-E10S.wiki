@@ -9,5 +9,9 @@ Welcome to the BBSFox-E10S wiki!
 BBSFox套件頁面: https://addons.mozilla.org/zh-tw/firefox/addon/bbsfox/<BR>
 BBSFox MozTW討論區頁面: https://forum.moztw.org/viewtopic.php?t=30217<BR>
 E10S說明頁面: https://developer.mozilla.org/en-US/Add-ons/Working_with_multiprocess_Firefox<BR><BR>
+message manager: https://developer.mozilla.org/en-US/Firefox/Multiprocess_Firefox/The_message_manager<BR><BR>
+nsIFrameScriptLoader: https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFrameScriptLoader<BR><BR>
+nsIMessageListenerManager: https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIMessageListenerManager<BR><BR>
+Frame script loading and lifetime: https://developer.mozilla.org/en-US/Firefox/Multiprocess_Firefox/Frame_script_loading_and_lifetime<BR><BR>
 
 徵求想參與開發的伙伴, 討論目前套件問題, 原始碼修改, 功能需求等.
