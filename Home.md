@@ -16,3 +16,4 @@ Frame script loading and lifetime: https://developer.mozilla.org/en-US/Firefox/M
 Cross Process Object Wrappers: https://developer.mozilla.org/en-US/Firefox/Multiprocess_Firefox/Cross_Process_Object_Wrappers<BR><BR>
 
 徵求想參與開發的伙伴, 討論目前套件問題, 原始碼修改, 功能需求等.
+目前這個專案還是Legacy extensions, 看能不能改成用addon SDK開發, 不然估計以後會遇到越來越多問題.
