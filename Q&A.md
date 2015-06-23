@@ -15,11 +15,11 @@
 ## 點了BBS中的鏈結可以不要跳到新分頁嗎？
 首先，**FireFox>選項>分頁>用新分頁開啟鏈結後自動切換至該分頁** 取消勾選。
 之後有5種方法可以選擇(擇一即可)：
-* 裝TMP，**TMP設定>分頁>開啟分頁>彈出視窗** 取消勾選。這個算是建議的作法之一，但是也可能有人不想多裝這個套件。
-* about:config 搜尋 browser.tabs.loadDivertedInBackground 改成 true。此方法比較**不建議**，會連帶影響 Firefox 視窗的一些行為，像是其他軟體要以 Firefox 開啟一個網址時，Firefox 不會自動被帶到前景。
-* about:config 搜尋 extensions.bbsfox2.DevVersion 改成 true，然後 **BBSFox選項>設定>滑鼠>BBS畫面點擊鏈結後不要自動跳到新的分頁** 勾選它。(不建議)
+* 裝[TMP](https://addons.mozilla.org/zh-tw/firefox/addon/tab-mix-plus/)，**TMP設定>分頁>開啟分頁>彈出視窗** 取消勾選。這個算是建議的作法之一，但是也可能有人不想多裝這個套件。
+* Firefox 網址列輸入 **about:config** 搜尋 **browser.tabs.loadDivertedInBackground** 改成 **true**。此方法比較**不建議**，會連帶影響 Firefox 視窗的一些行為，像是其他軟體要以 Firefox 開啟一個網址時，Firefox 不會自動被帶到前景。
+* 啟用[開發版模式](https://github.com/ettoolong/BBSFox-E10S/wiki/DeveloperMode)，然後在 **BBSFox選項>設定>滑鼠>BBS畫面點擊鏈結後不要自動跳到新的分頁** 勾選它。(不建議)
 * 習慣以滑鼠中鍵替代左鍵點選(無中鍵的環境除外，例如：筆電觸控板)。作者最建議的是這一個，因為這是標準 Firefox 在一般網頁的操作方式，滑鼠中鍵點選鏈結就會自動以背景開啟鏈結，BBSFox 的設計概念是讓 BBS 上的所有操作都和一般網頁一致。所以會建議使用者習慣Firefox 原有的操作和設計，或用其他套件來自訂。
-* 搭配 FireGestures 套件，設定[用新分頁開啟鏈結(背景分頁)]這個手勢，要一次開很多連結時候可以用：**進階設定>按鍵手勢>按住ctrl鍵並劃過鏈結>於分頁中開啟所有劃過的連結**。
+* 搭配 [FireGestures](https://addons.mozilla.org/zh-tw/firefox/addon/firegestures/) 套件，設定[用新分頁開啟鏈結(背景分頁)]這個手勢，要一次開很多連結時候可以用：**進階設定>按鍵手勢>按住ctrl鍵並劃過鏈結>於分頁中開啟所有劃過的連結**。
 
 ## 不能拉寬字體填滿寬螢幕？
 * 可在 **BBSFox選項>設定>顯示>畫面顯示字體大小調整方式>維持字體長寬比** 取消勾選。
@@ -32,12 +32,12 @@
 * **BBSFox選項>設定>顯示>字元顯示>編碼** 自行輸入gb2312，但是因為沒測試，不敢保證沒問題。
 
 ## 不能支援 Firefox 38 以前的版本嗎？
-* Firefox 16開始取消一些舊的CSS3 prefix，以符合標準，加上BBSFox 2.2.59在AMO套件驗證下有很多相容舊版產生的驗證警告，為了往後對新版Firefox的相容性更好，自BBSFox 4.0.0版開始放棄對太老舊的Firefox版本的支援。
+* Firefox 16開始取消一些舊的 CSS3 prefix，以符合標準，加上 BBSFox 2.2.59 在 AMO 套件驗證下有很多相容舊版產生的驗證警告，為了往後對新版 Firefox 的相容性更好，自BBSFox 4.0.0 版開始放棄對太老舊的 Firefox 版本的支援。
 
 ## 套件衝突怎麼辦？
 * 提供您的套件清單，不過最好您能夠先試一下是和哪個套件衝，能修正的會儘量修。
 
-## 要裝正式版還是測試版？
+## 要裝AMO上的正式版還是這邊的測試版？
 * 想協助作者測試新功能、新修改的請裝測試版，可以改善此套件的品質。沒人測試可能會造成某些問題未被發現而流入正式版本。反映問題前也請先看看是否已在最新的測試版中被修正。
 
 ## 我可以在 [AMO](https://addons.mozilla.org/zh-tw/firefox/addon/bbsfox/) 官網反映問題嗎？
