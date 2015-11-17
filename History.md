@@ -5,7 +5,7 @@ BBSFox 專案始於 2009 年 10 月，最初的版本源自 MozTW 上出現過�
 * 2010 年 5 月，在 MozTW 上開始了討論串(BBSFox 1.0.17 版)，收集網友的意見，滑鼠瀏覽和滑鼠手勢的支援就是在這時期加入的，並引入 CSS3 特性處理雙色字顯示以及 UAO 的轉換支援。
 * 2010 年 8 月，BBSFox 在 AMO 上通過審核釋出第一個正式版 BBSFox 1.0.65。
 * 2011 年 4 月，BBSFox 2 推出，引入部份 CSS3 特性，作出第二版的顯示模組，提供好讀模式，下載文章等功能。
-* 2013 年 2 月，BBSFox 3 推出，引入更多 CSS3 特性，作出第三版的顯示模組，支援字體拉伸和自訂行列數，複製 ANSI 色碼，支援SSH連線。
+* 2013 年 2 月，BBSFox 3 推出，引入更多 CSS3 特性，作出第三版的顯示模組，支援字體拉伸和自訂行列數，複製 ANSI 色碼，支援 SSH 連線。
 * 2015 年 5 月，BBSFox 4 推出，改寫了大量原始碼，將專案移至 GitHub，加入對 Firefox E10S 的支援並持續強化顯示模組，可支援自訂顯示色彩。
 
 ## 為什麼要使用純文字顯示模組？
@@ -34,11 +34,11 @@ BBSFox 堅持使用純文字顯示模組的原因在於使 BBSFox 能和 Firefox
 
 原始碼內容：
 * Hong Jen Yee (pcmanfx 的原作者)
-* u881831(forum.moztw.org) 協助問題修正，同時也是pcmanfx-0.1.8_r40+_alpha版本的作者
+* u881831 (forum.moztw.org) 協助問題修正，同時也是 pcmanfx-0.1.8_r40+_alpha 版本的作者
 
 英文版翻譯：
-* pc102880(forum.moztw.org)
-* u881831(forum.moztw.org)
+* pc102880 (forum.moztw.org)
+* u881831 (forum.moztw.org)
 
 技術協助、功能建議、測試和問題回報：
 * pc102880 (forum.moztw.org)
