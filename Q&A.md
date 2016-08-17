@@ -43,6 +43,25 @@
 ## 要裝AMO上的正式版還是這邊的測試版？
 * 想協助作者測試新功能、新修改的請裝測試版，可以改善此套件的品質。沒人測試可能會造成某些問題未被發現而流入正式版本。反映問題前也請先看看是否已在最新的測試版中被修正。
 
+## 安裝測試版時因套件未簽章而無法安裝
+* 若是使用 [Developer Edition](https://www.mozilla.org/firefox/developer/) / [Beta](https://www.mozilla.org/firefox/channel/#beta) / [Nightly](https://nightly.mozilla.org/) 版 Firefox：
+  * 於網址列輸入 **about:config** 搜尋 **xpinstall.signatures.required** 改成 **false**，即可安裝未簽章套件。
+* 若是使用 [Stable](https://www.mozilla.org/firefox/channel/#firefox) 版 Firefox：
+  * 在 Firefox 的安裝路徑的 defaults/pref 資料夾新增一個 config-prefs.js 檔案，內容如下：
+  ```javascript
+pref("general.config.obscure_value", 0);
+pref("general.config.filename", "config.js");
+  ```
+  * 在 Firefox 安裝路徑下新增一個 config.js 檔案，內容如下：
+  ```javascript
+//
+try {
+  Components.utils.import("resource://gre/modules/addons/XPIProvider.jsm", {})
+    .eval("SIGNED_TYPES.clear()");
+} catch(ex) {}
+  ```
+  * 設定完成後即可安裝未簽章套件。
+
 ## 我可以在 [AMO](https://addons.mozilla.org/zh-tw/firefox/addon/bbsfox/) 官網反映問題嗎？
 * 建議不要，那邊不是討論區，因此作者沒辦法反覆回文或聯絡您來確認問題，對修正問題沒半點幫助，但是在那邊提出您對套件的建議是可以的。
 * 套件問題可在 [MozTW 的 BBSFox討論串](https://forum.moztw.org/viewtopic.php?t=30217) 中反映或是統一在 [這邊](https://github.com/ettoolong/BBSFox-E10S/issues) 回報，或是直接寫信給作者。
