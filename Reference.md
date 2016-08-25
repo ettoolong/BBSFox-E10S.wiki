@@ -5,6 +5,7 @@ Add-on SDK | [原始碼(GitHub)](https://github.com/mozilla/addon-sdk/tree/maste
 * [Add-on SDK](https://developer.mozilla.org/en-US/Add-ons/SDK)
 * [jpm](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm) | [Signing Firefox add-ons with jpm sign](https://blog.mozilla.org/addons/2015/12/18/signing-firefox-add-ons-with-jpm-sign/) | [Using third-party modules (jpm)](https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/Using_third-party_modules_(jpm))
 * [package.json](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/package_json)
+* [Module structure of the SDK](https://developer.mozilla.org/zh-TW/Add-ons/SDK/Guides/Module_structure_of_the_SDK) | [loader](https://developer.mozilla.org/en-US/Add-ons/SDK/Low-Level_APIs/_loader)
 * [preferences/service](https://developer.mozilla.org/en-US/Add-ons/SDK/Low-Level_APIs/preferences_service) | [simple-prefs](https://developer.mozilla.org/en-US/Add-ons/SDK/High-Level_APIs/simple-prefs)
 * [Localization](https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/l10n)
 * [Content Scripts](https://developer.mozilla.org/en-US/Add-ons/SDK/Guides/Content_Scripts)
@@ -46,7 +47,7 @@ XPCOM 相關
 
 ## 套件參考
 Telnet 連線套件
-* PCMan BBS 擴充套件(另稱pcmanfx) | [原始碼(GitHub)](https://github.com/pcman-bbs/pcman-firefox) | [原始碼(Google Code)](https://code.google.com/p/pcmanfx/) | [AMO](https://addons.mozilla.org/zh-tw/firefox/addon/pcman-bbs-extension/)
+* PCMan BBS 擴充套件(另稱pcmanfx) | [原始碼(GitHub)](https://github.com/pcman-bbs/pcman-firefox) | [AMO](https://addons.mozilla.org/zh-tw/firefox/addon/pcman-bbs-extension/)
 * pcmanfx 修改版 | [討論區(MozTW)](https://forum.moztw.org/viewtopic.php?t=30748)
 * pcmanfx-unofficial | [討論區(MozTW)](https://forum.moztw.org/viewtopic.php?t=31697)
 * FireBBS | [原始碼(GitHub)](https://github.com/l-hedgehog/firebbs.l-hedgehog) | [AMO](https://addons.mozilla.org/zh-tw/firefox/addon/firebbsl-hedgehog/)
