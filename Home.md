@@ -13,7 +13,7 @@ Welcome to the BBSFox-E10S wiki!
 Wiki 索引：
 * [如何連線](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost)
   * [建立 Telnet 連線](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost#%E5%BB%BA%E7%AB%8B-telnet-%E9%80%A3%E7%B7%9A)
-  * [立 SSH 加密連線](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost#%E5%BB%BA%E7%AB%8B-ssh-%E5%8A%A0%E5%AF%86%E9%80%A3%E7%B7%9A)
+  * [建立 SSH 加密連線](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost#%E5%BB%BA%E7%AB%8B-ssh-%E5%8A%A0%E5%AF%86%E9%80%A3%E7%B7%9A)
   * [設定自動登入](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost#%E8%A8%AD%E5%AE%9A%E8%87%AA%E5%8B%95%E7%99%BB%E5%85%A5)
   * [斷線問題](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost#%E6%96%B7%E7%B7%9A%E5%95%8F%E9%A1%8C)
   * [關閉連線中的分頁](https://github.com/ettoolong/BBSFox-E10S/wiki/ConnectToHost#%E9%97%9C%E9%96%89%E9%80%A3%E7%B7%9A%E4%B8%AD%E7%9A%84%E5%88%86%E9%A0%81)
