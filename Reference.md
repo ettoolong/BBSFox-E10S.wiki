@@ -43,6 +43,8 @@ XPCOM 相關
 其他參考
 * [Coding style guide](https://github.com/mozilla/addon-sdk/wiki/Coding-style-guide)
 * [Converting an old overlay-based Firefox extension into a restartless addon](https://flagfox.wordpress.com/2014/01/19/writing-restartless-addons/)
+* [XUL Migration Guide](https://developer.mozilla.org/en-US/Add-ons/SDK/Guides/XUL_Migration_Guide)
+* [Community developed modules](https://github.com/mozilla/addon-sdk/wiki/Community-developed-modules)
 * [UAO](https://moztw.org/docs/big5/)
 
 ## 套件參考
