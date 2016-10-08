@@ -1,7 +1,7 @@
 # 技術文件參考
 
 ## 技術文件
-Add-on SDK | [原始碼(GitHub)](https://github.com/mozilla/addon-sdk/tree/master/lib/sdk)
+Add-on SDK | [原始碼(GitHub)](https://github.com/mozilla/gecko-dev/tree/master/addon-sdk/source)
 * [Add-on SDK](https://developer.mozilla.org/en-US/Add-ons/SDK)
 * [jpm](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm) | [Signing Firefox add-ons with jpm sign](https://blog.mozilla.org/addons/2015/12/18/signing-firefox-add-ons-with-jpm-sign/) | [Using third-party modules (jpm)](https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/Using_third-party_modules_(jpm))
 * [package.json](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/package_json)
