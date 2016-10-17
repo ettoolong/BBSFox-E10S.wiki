@@ -50,20 +50,26 @@
 * 若是使用 [Developer Edition](https://www.mozilla.org/firefox/developer/) / [Beta](https://www.mozilla.org/firefox/channel/#beta) / [Nightly](https://nightly.mozilla.org/) 版 Firefox：
   * 於網址列輸入 **about:config** 搜尋 **xpinstall.signatures.required** 改成 **false**，即可安裝未簽章套件。
 * 若是使用 [Stable](https://www.mozilla.org/firefox/channel/#firefox) 版 Firefox：
-  * 在 Firefox 的安裝路徑的 defaults/pref 資料夾新增一個 config-prefs.js 檔案，內容如下：
-  ```javascript
+  * 方法一：
+    * 於網址列輸入 **about:debugging** 選擇 **載入暫用附加元件**，然後開啟下載的 xpi 檔即可安裝。
+    * 此方法也適用於 [Developer Edition](https://www.mozilla.org/firefox/developer/) / [Beta](https://www.mozilla.org/firefox/channel/#beta) / [Nightly](https://nightly.mozilla.org/) 版 Firefox。
+    * 以此方法安裝的套件會在關閉 Firefox 後自動移除。
+  * 方法二：
+    * 在 Firefox 的安裝路徑的 defaults/pref 資料夾新增一個 config-prefs.js 檔案，內容如下：
+    ```javascript
 pref("general.config.obscure_value", 0);
 pref("general.config.filename", "config.js");
-  ```
-  * 在 Firefox 安裝路徑下新增一個 config.js 檔案，內容如下：
-  ```javascript
+    ```
+
+      * 在 Firefox 安裝路徑下新增一個 config.js 檔案，內容如下：
+      ```javascript
 //
 try {
   Components.utils.import("resource://gre/modules/addons/XPIProvider.jsm", {})
     .eval("SIGNED_TYPES.clear()");
 } catch(ex) {}
-  ```
-  * 設定完成後即可安裝未簽章套件。
+      ```
+      * 設定完成後即可安裝未簽章套件。
 
 ## 我可以在 [AMO](https://addons.mozilla.org/zh-tw/firefox/addon/bbsfox/) 官網反映問題嗎？
 * 建議不要，那邊不是討論區，因此作者沒辦法反覆回文或聯絡您來確認問題，對修正問題沒半點幫助，但是在那邊提出您對套件的建議是可以的。
