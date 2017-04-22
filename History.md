@@ -76,6 +76,7 @@ BBSFox 堅持使用純文字顯示模組的原因在於使 BBSFox 能和 Firefox
 * mmis1000 (forum.moztw.org)
 * adam (forum.moztw.org)
 * house_chiu (forum.moztw.org)
+* kk7system (forum.moztw.org)
 * Treant (ptt.cc)
 * maplemeowcat (ptt.cc)
 * abatw (ptt.cc)
