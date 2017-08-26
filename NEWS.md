@@ -9,9 +9,9 @@
 回首過去，一路學習 Firefox 的套件架構，了解 Firefox XUL Overlay 機制，這段時期尤其辛苦，所有對套件開發有用的文件散落在 MDN 的所有角落，每次遇到問題都是花很多時間在找各種文件和可能有用的討論。然後新的 jetpack 架構推出，帶來線上的套件開發工具，
 緊接著 Add-on SDK 推出，推出 cfx 和 jpm 這些工具，不但開發套件所需的文件有了更有系統的整理，開發套件的門檻也降低了許多。然後 Firefox 開始推 E10S 架構，又回到了大家到處翻找文件讓套件支援 E10S 的痛苦時期。最後，Firefox 迎來了對 WebExtension 的支援，開發套件更加容易，也走向了 Mozilla 一直致力於開放和標準化的目標。
 
-而此時 Firefox 內部已有 3 套不同的套件架構(XUL/jetpack/WebExtension)，對維護 Firefox 的工程師來說，同時支援 3 組套件架構更是一項巨大的挑戰。Mozilla 將使用者的隱私和安全作為重要的目標，XUL Overlay 強大的改造能力帶來套件和使用者安全性的挑戰，基於安全性問題，取消 XUL Overlay 套件的支援是勢在必行。
+而此時 Firefox 內部已有 3 套不同的套件架構(XUL/Add-on SDK/WebExtension)，對維護 Firefox 的工程師來說，同時支援 3 組套件架構更是一項巨大的挑戰。Mozilla 將使用者的隱私和安全作為重要的目標，XUL Overlay 強大的改造能力帶來套件和使用者安全性的挑戰，基於安全性問題，取消 XUL Overlay 套件的支援是勢在必行。
 
-雖然最後 BBSFox 也從 XUL Overlay 移植到 jetpack 上，不過這並沒有延續 BBSFox 的壽命，只是讓 BBSFox 在最後的一年仍然保有對 E10S 的良好支援。至於用 WebExtension 改寫 BBSFox 這個問題，雖然有想過，但是因為 WebExtension 目前還缺一些關鍵的 API(主要是 Socket API)，所以沒辦法作，以後如果需要的 API 都支援了，我應該會把 BBSFox 用 WebExtension 改寫吧。
+雖然最後 BBSFox 也從 XUL Overlay 移植到 Add-on SDK 上，不過這並沒有延續 BBSFox 的壽命，只是讓 BBSFox 在最後的一年仍然保有對 E10S 的良好支援。至於用 WebExtension 改寫 BBSFox 這個問題，雖然有想過，但是因為 WebExtension 目前還缺一些關鍵的 API(主要是 Socket API)，所以沒辦法作，以後如果需要的 API 都支援了，我應該會把 BBSFox 用 WebExtension 改寫吧。
 
 另外有人提到 PTT 已支援 WebSocket 連線，BBSFox 可以用 WebSocket 來連，這樣就可以用目前的 WebExtension API 做到，這答案是肯定的。不過有兩個原因讓我暫時沒有想要這麼作：
 1. 已經有人做好了從 PttChrome 移植的版本，PttChrome 本身也是一套很不錯的 BBS Client 套件，功能和 BBSFox 也大同小異，重複的移植工作似乎不需要做兩次。當然，如果你還是很想讓 BBSFox 支援 WebSocket，你可以 Fork BBSFox 的專案，我可以給你一切有關 BBSFox 原始碼方面的協助。
