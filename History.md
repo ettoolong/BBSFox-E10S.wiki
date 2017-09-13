@@ -100,3 +100,5 @@ BBSFox 堅持使用純文字顯示模組的原因在於使 BBSFox 能和 Firefox
 * legnaleurc (github.com)
 * polar2031 (github.com)
 * ngoo5tsong5sik (github.com)
+* snyoung (github.com)
+* r901042004 (github.com)
